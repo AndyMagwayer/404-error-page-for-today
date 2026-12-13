@@ -1,4 +1,11 @@
 # 404-error-page-for-today
+
+## Verify the error page after deployment
+
+[index.html](index.html) and [main.css](main.css) implement the illustrated page, not the host's response logic. On a deployed copy, open a nonexistent path and check **Network → document → Status** in browser DevTools. Confirm that the illustration loads **and** that the document status is `404`.
+
+If the illustration appears with `200`, the host is serving a normal page or fallback. Also check the stylesheet request from a nested missing path; a relative stylesheet URL can resolve differently there than it does in a root preview.
+
 Pro tip: Even if a site doesn’t have an error page, you can see the error codes for yourself in your browser. In Chrome, for example, right-click on the page and hit “inspect.” You’ll see the set of developer tool panels. In the tab labeled “Console” you’ll see a list of any HTTP response codes that may be getting generated, along with a bunch of other “under the hood” info the server is telling your browser.
 
 Fun fact: A little-known Error 451 code exists and is sometimes used. The code is meant to be used when access is denied due to legal request, and is a reference to the dystopian novel “Fahrenheit 451.”
