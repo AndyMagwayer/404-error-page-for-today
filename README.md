@@ -1,3 +1,9 @@
+## Motion map
+
+The illustration and clouds have separate animations in `main.css`. Look for `jig`, `land` and `slide` when changing the main illustration; look for `cloudFloat` and the numbered cloud keyframes when changing the background. Verify a full loop after editing either layer.
+
+**Source to inspect:** [`index.html`](index.html), [`package.json`](package.json), [`main.css`](main.css).
+
 # 404-error-page-for-today
 Pro tip: Even if a site doesn’t have an error page, you can see the error codes for yourself in your browser. In Chrome, for example, right-click on the page and hit “inspect.” You’ll see the set of developer tool panels. In the tab labeled “Console” you’ll see a list of any HTTP response codes that may be getting generated, along with a bunch of other “under the hood” info the server is telling your browser.
 
