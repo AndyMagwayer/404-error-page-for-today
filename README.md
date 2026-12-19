@@ -23,3 +23,7 @@ They click or type a misspelled link
 The effect of “link rot” is a byproduct of the first reason, old links. Websites are regularly updated, moved, or deleted. But no one person can fully control, or know, the network of external properties linking to their page. This means that although the links live on, they point to a page that no longer exists. Thus, link rot. It’s so widespread that half of the links cited in Supreme Court opinions no longer host the original content, according to one estimate.
 
 Since we can’t control who might be sending visitors to dead links on our domain, the next best thing we can do is have a great 404 error page set up. Even though sending visitors to an error page isn’t an ideal experience, it’s still an experience you can own.
+
+## Run a local preview without Vite
+
+The illustration uses inline SVG in [index.html](index.html) and directly links [main.css](main.css). Open the HTML beside that file for a quick rendering check without installing packages. [package.json](package.json) lists Vite as a development dependency, not as a requirement for seeing the static illustration.
