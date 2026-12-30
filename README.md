@@ -23,3 +23,7 @@ They click or type a misspelled link
 The effect of “link rot” is a byproduct of the first reason, old links. Websites are regularly updated, moved, or deleted. But no one person can fully control, or know, the network of external properties linking to their page. This means that although the links live on, they point to a page that no longer exists. Thus, link rot. It’s so widespread that half of the links cited in Supreme Court opinions no longer host the original content, according to one estimate.
 
 Since we can’t control who might be sending visitors to dead links on our domain, the next best thing we can do is have a great 404 error page set up. Even though sending visitors to an error page isn’t an ideal experience, it’s still an experience you can own.
+
+## Preview the illustration with reduced motion
+
+[main.css](main.css) attaches infinite animations to clouds, tracks, ground bumps, car layers and braces; it does not contain a `prefers-reduced-motion` override. In a real error-page integration, test with the browser's reduced-motion preference enabled as well as the normal animation. The error message and recovery controls should remain usable with the moving illustration stopped.
