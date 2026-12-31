@@ -23,3 +23,7 @@ They click or type a misspelled link
 The effect of “link rot” is a byproduct of the first reason, old links. Websites are regularly updated, moved, or deleted. But no one person can fully control, or know, the network of external properties linking to their page. This means that although the links live on, they point to a page that no longer exists. Thus, link rot. It’s so widespread that half of the links cited in Supreme Court opinions no longer host the original content, according to one estimate.
 
 Since we can’t control who might be sending visitors to dead links on our domain, the next best thing we can do is have a great 404 error page set up. Even though sending visitors to an error page isn’t an ideal experience, it’s still an experience you can own.
+
+## Place the graphic inside the document body
+
+In the checked-in [index.html](index.html), the `.main` wrapper and its inline SVG appear before the closing `</head>` tag; the explicit `<body>` is otherwise empty. Browsers may recover by implicitly beginning the body, which can mask the malformed structure in a visual preview. When embedding the illustration into an error-page template, place the wrapper inside `<body>` and retain only document metadata and stylesheet references in `<head>`. Verify the parsed DOM as well as the rendered picture.
